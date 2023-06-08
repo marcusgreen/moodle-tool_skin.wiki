@@ -13,7 +13,7 @@ The drawback to adding arbitrary javascript is that it is easy to get wrong and 
 It was created by Marcus Green, creator of the Gapfill and Wordselect question types with over 20 years of experience with Moodle. Currently employed by Moodle certified Partner Catalyst EU. I feel privileged to work for them as they are incredibly knowledgable about Moodle and focused on Free/Libre code. For consulting, hosting and more go to https://www.catalyst-eu.net. More about me here https://examulator.com/marcus/
 
 ## Who can create skins?
-Admin access is required to add/edit/delete skins. Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of skins will be created allowing non experts to add them. To help with this skins can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply skins by adding the matching tag, however they will need to know the tag names.
+Admin access is required to add/edit/delete skins. Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of skins will be created allowing non experts to add them. To help with this skins can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply skins by adding the matching tag, however they will need to know the tag names. The code for this plugin is available from https://github.com/marcusgreen/moodle-tool_skin
 
 ## Limitations
 
