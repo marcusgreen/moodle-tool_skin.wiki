@@ -18,5 +18,6 @@ Admin access is required to add/edit/delete skins. Knowledge of HTML/CSS/Javascr
 ## Limitations
 
 These skins will NOT work with the Mobile app as it usesa different way to manage output.
+
 The skins plugin has only been tested against Moodle Core boost theme, you experience may vary with other themes.
 
