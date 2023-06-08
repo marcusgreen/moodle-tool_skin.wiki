@@ -1,7 +1,7 @@
 The Moodle skin tool plugin allows administrators to create "mini themes", that can be applied by teachers to activities that allow tags to be assigned to them. It was designed with the quiz module in mind and is strongly influenced by the work of Dominique Bauer who has over many years created javascript snippets to alter behaviour for users, particularly of the quiz. You can see Dominiques work at https://dynamiccourseware.org/. These skins will NOT work with the Mobile app as it uses
 a different way to manage output.
 
-The drawback to adding arbitrary javascript is that it is easy to get wrong and requires an understanding of Moodle beyond many teachers. This plugin allows non technical people to simply add one or more tags to an activity and the pre-defined script will be applied to the selected page.
+The drawback to adding arbitrary javascript is that it is easy to get wrong and requires an understanding of Moodle and javascript beyond many teachers. This plugin allows non technical people to simply add one or more tags to an activity and the pre-defined script will be applied to the selected page.
 
 A trivial example of a skin is one that changes the CSS of a specific page.
 
