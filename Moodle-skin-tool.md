@@ -1,5 +1,7 @@
 ## What it does
-The Moodle skin tool plugin allows administrators to create "mini themes", that can be applied by teachers to activities that allow tags to be assigned to them. It allows the addition of CSS, Javascript and HTML to the end of a Moodle page. The CSS can modify appearance (e.g. change the font size of a div based on id or name, and the javascript can change behaviour and appearence, e.g. hide or move items and show popups.
+The Moodle skin tool plugin allows administrators to create "mini themes", that can be applied by teachers to activities that allow tags to be assigned to them. For example if you had a skin called big-question-font you could add the matching tag to an instance of quiz and it would increase the size of the question font for that quiz.
+
+It allows the addition of CSS, Javascript and HTML to the end of a Moodle page. The CSS can modify appearance (e.g. change the font size of a div based on id or name, and the javascript can change behaviour and appearence, e.g. hide or move items and show popups.
 
 ## Why it was created.
 
