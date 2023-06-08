@@ -5,8 +5,7 @@ It allows the addition of CSS, Javascript and HTML to the end of a Moodle page. 
 
 ## Why it was created.
 
-It was designed with the quiz module in mind and is strongly influenced by the work of Dominique Bauer who has over many years created javascript snippets to alter behaviour for users, particularly of the quiz. You can see Dominiques work at https://dynamiccourseware.org/. These skins will NOT work with the Mobile app as it uses
-a different way to manage output.
+It was designed with the quiz module in mind and is strongly influenced by the work of Dominique Bauer who has over many years created javascript snippets to alter behaviour for users, particularly of the quiz. You can see Dominiques work at https://dynamiccourseware.org/. 
 
 The drawback to adding arbitrary javascript is that it is easy to get wrong and requires an understanding of Moodle and javascript beyond many teachers. This plugin allows non technical people to simply add one or more tags to an activity and the pre-defined script will be applied to the selected page.
 
@@ -14,10 +13,10 @@ The drawback to adding arbitrary javascript is that it is easy to get wrong and 
 It was created by Marcus Green, creator of the Gapfill and Wordselect question types with over 20 years of experience with Moodle. Currently employed by Moodle certified Partner Catalyst EU. I feel privileged to work for them as they are incredibly knowledgable about Moodle and focused on Free/Libre code. For consulting, hosting and more go to https://www.catalyst-eu.net. More about me here https://examulator.com/marcus/
 
 ## Who can create skins?
-Admin access is required to add/edit/delete skins. Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of skins will be created allowing non experts to add them. To help with this skins can be imported/and exported as plain text/json files by an admin with web access.
+Admin access is required to add/edit/delete skins. Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of skins will be created allowing non experts to add them. To help with this skins can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply skins by adding the matching tag, however they will need to know the tag names.
 
+## Limitations
 
-A trivial example of a skin is one that changes the CSS of a specific page.
-
-
+These skins will NOT work with the Mobile app as it usesa different way to manage output.
+The skins plugin has only been tested against Moodle Core boost theme, you experience may vary with other themes.
 
