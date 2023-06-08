@@ -23,4 +23,7 @@ These skins will NOT work with the Mobile app as it uses a different way to mana
 
 The skins plugin has only been tested against Moodle Core boost theme, you experience may vary with other themes.
 
-The plugin uses callbacks that means additional processing to every page. When the first page is visited a database call to get a unique list of all skins available. It then checks to see if there is a skin for that page. The list of available skins is stored in a user session cache. This means that on every subsequent page request during a session no database call is required for pages that do not have a skin associated. This mitigates any performance overhead.
+It was created and tested under Moodle 4.1. However it should work with all recent versions of Moodle.
+
+## Performance
+The plugin uses callbacks that means additional processing to every page. When the first page is visited a database call to get a unique list of all skins available. It then checks to see if there is a skin for that page. The list of available skins is stored in a user session cache. This means that on every subsequent page request during a session, no database call is required for pages that do not have a skin associated. This mitigates any performance overhead.
