@@ -16,7 +16,9 @@ It was created by Marcus Green, creator of the Gapfill and Wordselect question t
 
 ## Who can create skins?
 Admin access is required to add/edit/delete skin, the editing interface can be found from Moodle root at admin/tool/skin/db/skin_edit.php
-Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of skins will be created allowing non experts to add them. To help with this skins can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply skins by adding the matching tag, however they will need to know the tag names. 
+Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of skins will be created allowing non experts to add them.
+
+To help with this, skins can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply skins by adding the matching tag, however they will need to know the tag names. 
 
 ## Limitations
 
