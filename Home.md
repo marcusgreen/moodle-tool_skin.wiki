@@ -24,6 +24,8 @@ To help with this, skins can be imported/and exported as plain text/json files b
 
 These skins will NOT work with the Mobile app as it uses a different way to manage output.
 
+Although I describe it as a "mini theme", it cannot do many/most things a theme can do, e.g. override a renderer.
+
 The skins plugin has only been tested against Moodle Core boost theme, your experience may vary with other themes.
 
 It was created and tested under Moodle 4.1. However it should work with all recent versions of Moodle.
