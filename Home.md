@@ -20,10 +20,9 @@ Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of
 
 To help with this, skins can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply skins by adding the matching tag, however they will need to know the tag names. 
 
-## What can be done with it?
+## Examples?
 
-CSS (cascading style sheets) can be added to change the appearance of page elements. For example to change the text of quiz questions to be
-large and green this could be added to the CSS box of a skin.
+To change the text of quiz questions to be large and green this could be added to the CSS box of a skin.
 
 ```css
 .que .qtext {
@@ -31,9 +30,9 @@ large and green this could be added to the CSS box of a skin.
   	color:green;
 }
 ```
-CSS can be used to hide elements and javascript can be used to move elements and to add a certain amount of 
-interactivity. For example Dominique Bauer has a script for the quiz that adds a "Are you sure" box when
+Dominique Bauer has a script for the quiz that adds a "Are you sure" box when
 you click the next button.
+https://dynamiccourseware.org/course/view.php?id=77&section=28
 
 ## Limitations
 
@@ -41,7 +40,8 @@ These skins will NOT work with the Mobile app as it uses a different way to mana
 
 Although I describe it as a "mini theme", it cannot do many/most things a theme can do, e.g. override a renderer.
 
-The skins plugin has only been tested against Moodle Core boost theme, your experience may vary with other themes.
+The skins plugin has only been tested against Moodle Core boost theme, your experience may vary with other themes, though I cannot
+imagine a theme where it will not work at all.
 
 It was created and tested under Moodle 4.1. However it should work with all recent versions of Moodle.
 
