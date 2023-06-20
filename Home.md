@@ -31,6 +31,9 @@ large and green this could be added to the CSS box of a skin.
   	color:green;
 }
 ```
+CSS can be used to hide elements and javascript can be used to move elements and to add a certain amount of 
+interactivity. For example Dominique Bauer has a script for the quiz that adds a "Are you sure" box when
+you click the next button.
 
 ## Limitations
 
