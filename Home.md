@@ -20,6 +20,18 @@ Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of
 
 To help with this, skins can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply skins by adding the matching tag, however they will need to know the tag names. 
 
+## What can be done with it?
+
+CSS (cascading style sheets) can be added to change the appearance of page elements. For example to change the text of quiz questions to be
+large and green this could be added to the CSS box of a skin.
+
+```css
+.que .qtext {
+  	font-size:2em;
+  	color:green;
+}
+```
+
 ## Limitations
 
 These skins will NOT work with the Mobile app as it uses a different way to manage output.
