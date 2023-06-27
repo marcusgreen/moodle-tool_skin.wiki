@@ -7,7 +7,7 @@ The code for this plugin is available under the GPL License from https://github.
 
 ## Why it was created.
 
-It was designed with the quiz module in mind and is strongly influenced by the work of Dominique Bauer who has over many years created javascript snippets to alter behaviour for users, particularly of the quiz. You can see Dominiques work at https://dynamiccourseware.org/. 
+It was designed with the quiz module in mind and is strongly influenced by the work of Dominique Bauer who has over many years created javascript snippets to alter behaviour and appearance of Moodle for users, particularly of the quiz. You can see Dominiques work at https://dynamiccourseware.org/. 
 
 The drawback to adding arbitrary javascript is that it is easy to get wrong and requires an understanding of Moodle and javascript beyond many teachers. This plugin allows non technical people to simply add one or more tags to an activity and the pre-defined script will be applied to the selected page.
 
